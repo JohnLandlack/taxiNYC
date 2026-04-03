@@ -1,0 +1,11 @@
+# Ignoriši Python virtuelno okruženje
+.venv/
+venv/
+
+# Ignoriši ogromne setove podataka
+*.csv
+*.tsv
+
+# Ignoriši sistemske fajlove
+__pycache__/
+.DS_Store
